@@ -2,6 +2,58 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.7.1
+
+### Changed
+
+- The program opens in a small window in the middle of the screen with the logo, the welcome scene and a bar that checks for updates, then grows to full size; nothing zooms and the welcome scene no longer shows over the app.
+- Tables fit the window on more screens, with the header and footer always in view, including lists with a hint line under them, lists beside another panel, and empty lists.
+
+## 6.7.0
+
+### Added
+
+- Bills name what was sold: `7 TABS`, `5 CAPS`, `2 STRIPS`, `2 VIALS`, with the MRP, rate and PTR per strip for whole strips.
+- IGST on sales to registered buyers in another state, and support for e-invoicing through a provider of your choice (off until set up).
+- Every save opens the Windows "Save as" window, with the name filled in.
+
+### Changed
+
+- The Wholesaler Format is the default invoice for new print settings.
+- Everything listed under 6.6.0 below, which was never published on its own, is part of 6.7.0.
+
+### Fixed
+
+- A bill's jurisdiction line printed twice.
+- A delivery challan's signature boxes overlapped a long list of items.
+- Several bills opened at once could freeze the program.
+
+## 6.6.0 (not published on its own; part of 6.7.0)
+
+### Added
+
+- **Set your own column widths.** Drag the right edge of a column title to make a table column wider or narrower; double-click the edge to go back to automatic widths. The widths are remembered for that table. From the keyboard: Alt+Shift+Left or Right on a column title.
+- **A settings bar on every settings screen**, with the categories and their screens across the top, and **Find a setting** to search them.
+- **A warning before a customer is added twice.** While you type a phone number or email that is already saved, the customer form names who has it, with a link to open them. A new customer is then added only after you press **Add anyway**.
+- **A selection bar** at the foot of the page when you tick invoices in Sales or products in Stock, with what you can do with them. Esc clears the selection.
+- **Page numbers and Go to** under long lists. Page Up and Page Down turn pages while the keyboard is there.
+- **A trail above the title** of an invoice, quotation, delivery challan and sales order page. Alt+Left goes back.
+- The figures at the top of the dashboard now open the page behind them.
+
+### Changed
+
+- A new look for buttons, tables, entry boxes, the calendar, tabs, labels, messages and the settings screens. Paid and healthy items are no longer shown in green.
+- On list screens such as Sales, Customers, Products and Suppliers, a line with several actions keeps them in one menu (the three dots).
+- The small icon buttons at the end of a table line show only on the line under the pointer, the selected line or the line the keyboard is on. The Remind button on the dashboard does the same.
+- PDF, CSV and Excel buttons have their own file icons.
+- The Penqwin Barcode invoice has a **Rate** column, and prints the maker's short name on one line. The wide distributor invoice also prints the short name.
+
+### Fixed
+
+- In the calendar, the month and the year are now picked inside the calendar, so choosing one no longer closes it.
+- A calendar opened inside another pop-up, such as the working date or a filter, no longer closes that pop-up before a date can be chosen.
+- The % and rupee switch in a narrow discount column no longer breaks the column title.
+
 ## 6.5.1
 
 ### Changed

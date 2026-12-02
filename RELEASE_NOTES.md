@@ -1,3 +1,56 @@
+## Penqwin ERP 6.7.1
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.7.1.exe` (the full installer) | 29.3 MB | `1d97db5c89931d4974f76d9deea54915e0c966758740e9749af72a2c97cf71ae` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.0 MB | `b56f7d1b9b2303ab8e55b5f1587f178f9454bc61cb4c13224da48a361ef0d8e0` |
+
+`Penqwin-ERP-6.7.1-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
+
+### New in 6.7.1
+
+- **A calmer start-up.** The program opens in a small window in the middle of the screen: the logo comes up, the welcome scene plays with a bar under it while the program checks for updates, then the window grows and your dashboard is there. Nothing zooms, and the welcome scene no longer shows over the app.
+- **Tables fit the window on more screens.** A list's header stays at the top and its footer at the bottom, with the rows scrolling between them, including lists with a hint line under them, lists beside another panel, and empty lists.
+
+### New in 6.7.0
+
+- **Bills say what was sold.** Loose tablets and capsules print as `7 TABS` or `5 CAPS`; whole strips print as `2 STRIPS`, with the MRP, rate and PTR per strip so rate x quantity equals the amount; other single packs print as `2 VIALS` or `1 BOTTLE`. Every bill layout and the thermal receipts follow.
+- **IGST on sales to registered buyers in another state**, shown on bills, returns, credit notes, accounts and GST returns, and support for e-invoicing through a provider of your choice (off until you set it up). Check your own advisor's view before using it on real bills.
+- **The Wholesaler Format is the default invoice** for new print settings, and a bill's jurisdiction line no longer prints twice.
+- **A delivery challan's signature boxes no longer overlap** a long list of items.
+- **Every save opens the Windows "Save as" window**, with the name filled in.
+- A safer way of creating bills when several are opened at once.
+
+#### What was new in 6.6.0 (this version was never published on its own; its changes are part of 6.7.0)
+
+- **Set your own column widths.** Drag the right edge of a column title to make a table column wider or narrower; double-click the edge to go back to automatic widths. The widths are remembered for that table. From the keyboard: Alt+Shift+Left or Right on a column title.
+- **A settings bar on every settings screen**, with the categories and their screens across the top, and **Find a setting** to search them.
+- **A warning before a customer is added twice.** While you type a phone number or email that is already saved, the customer form names who has it, with a link to open them. A new customer is then added only after you press **Add anyway**.
+- **A selection bar** at the foot of the page when you tick invoices in Sales or products in Stock, with what you can do with them. Esc clears the selection.
+- **Page numbers and Go to** under long lists. Page Up and Page Down turn pages while the keyboard is there.
+- **A trail above the title** of an invoice, quotation, delivery challan and sales order page. Alt+Left goes back.
+- The figures at the top of the dashboard now open the page behind them.
+
+##### Changed
+
+- A new look for buttons, tables, entry boxes, the calendar, tabs, labels, messages and the settings screens. Paid and healthy items are no longer shown in green.
+- On list screens such as Sales, Customers, Products and Suppliers, a line with several actions keeps them in one menu (the three dots).
+- The small icon buttons at the end of a table line show only on the line under the pointer, the selected line or the line the keyboard is on. The Remind button on the dashboard does the same.
+- PDF, CSV and Excel buttons have their own file icons.
+- The Penqwin Barcode invoice has a **Rate** column, and prints the maker's short name on one line. The wide distributor invoice also prints the short name.
+
+##### Fixed
+
+- In the calendar, the month and the year are now picked inside the calendar, so choosing one no longer closes it.
+- A calendar opened inside another pop-up, such as the working date or a filter, no longer closes that pop-up before a date can be chosen.
+- The % and rupee switch in a narrow discount column no longer breaks the column title.
+
 ## Penqwin ERP 6.5.1
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
