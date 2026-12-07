@@ -2,6 +2,29 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.8.0
+
+### Added
+
+- Tabs: up to 10 screens open at once, keeping what was typed.
+- A start screen with quick actions, quick reports, the day's figures and a choice of backgrounds. The app opens on it.
+- Medicine-wise profit, and a medicine search in batch-wise profit.
+- Downloadable import templates for Excel and Google Sheets.
+- Opening stock from anywhere, with a tax-inclusive or exclusive purchase rate.
+- Editable payroll rates and statutory charges.
+
+### Changed
+
+- A new app frame with a top or side bar layout, a new app icon, and more compact screens, forms and dialogs.
+- Windows display scaling and text size no longer change the app's layout.
+- Row actions in tables show on hover or in the row's menu.
+
+### Fixed
+
+- Batch numbers and MRPs typed while reviewing an imported purchase invoice were not taken.
+- A repeated "Could not load this screen" notice at the sale counter when the saved default doctor no longer existed.
+- Keyboard shortcuts on redrawn forms, dim text, and other problems found in a full check of the app.
+
 ## 6.7.1
 
 ### Changed

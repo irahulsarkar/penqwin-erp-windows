@@ -1,4 +1,4 @@
-## Penqwin ERP 6.7.1
+## Penqwin ERP 6.8.0
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
 
@@ -8,10 +8,29 @@ Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the
 
 | File | Size | SHA-256 |
 |---|---|---|
-| `Penqwin-ERP-Windows-6.7.1.exe` (the full installer) | 29.3 MB | `1d97db5c89931d4974f76d9deea54915e0c966758740e9749af72a2c97cf71ae` |
-| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.0 MB | `b56f7d1b9b2303ab8e55b5f1587f178f9454bc61cb4c13224da48a361ef0d8e0` |
+| `Penqwin-ERP-Windows-6.8.0.exe` (the full installer) | 29.2 MB | `ac9b5ea8b181b8b414ba95cda2bf1955ea83e9929c5386d649cf4d50375be248` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.1 MB | `1159f3478ca8196f545b32fd670c062f62d4d561932616b0e03ceae98f178387` |
 
-`Penqwin-ERP-6.7.1-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
+`Penqwin-ERP-6.8.0-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
+
+### New in 6.8.0
+
+- **Tabs.** Keep up to 10 screens open at once; what you typed stays as you switch between them. Ctrl+Tab and Ctrl+1 to 0 move between them, Ctrl+W closes one, Ctrl+Shift+T brings it back.
+- **A start screen** with quick actions, quick reports and the day's figures. The app opens on it. Choose from five backgrounds or use your own picture.
+- **A new app frame.** Menus along the top, quick actions in the side bar, and the date, financial year and Undo in the status bar. A top bar or side bar layout, your choice.
+- **A new app icon**, and screens, forms and dialogs redrawn to be more compact and easier to read.
+- **The app keeps its own size.** Windows display scaling and text size no longer stretch or rearrange the screens.
+- **Medicine-wise profit**, and a medicine search in batch-wise profit.
+- **Opening stock from anywhere**, with a choice of whether the purchase rate includes tax.
+- **Import templates** you can download, fill in Excel or Google Sheets and import.
+- **Payroll rates and statutory charges can be edited** when the rules change.
+- **Row actions in tables** now appear when you point at a row, or from its menu.
+
+### Fixed
+
+- Batch numbers and MRPs typed while reviewing an imported purchase invoice are now taken.
+- "Could not load this screen" kept appearing at the sale counter when the saved default doctor no longer existed.
+- Keyboard shortcuts on the redrawn forms, dim text on several screens, and other problems found in a full check of the app.
 
 ### New in 6.7.1
 
