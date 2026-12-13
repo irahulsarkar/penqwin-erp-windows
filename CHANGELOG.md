@@ -2,6 +2,16 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.14.0
+
+### Added
+
+- Notification Center: One screen for everything that needs you, with Inbox, Snoozed, Dismissed and History views, search and categories. Record a supplier payment or move its due date, deposit, clear or bounce a cheque, or take a backup from the notification itself. Each check can be switched on or off there.
+- Reminders: Add your own reminders, once or repeating daily to yearly. They are saved with your data, so backups include them.
+- New start screen: A choice of backgrounds, and a weekly or monthly calendar of supplier dues, cheques, expiry, refills, GST return dates and your reminders.
+- New icons: A new colour icon set on the side bar, start screen and settings, with small animations when you point at them.
+- File icons: PDF, CSV, Excel, JSON and picture buttons each have their own icon.
+
 ## 6.13.0
 
 ### Added

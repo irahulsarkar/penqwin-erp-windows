@@ -1,3 +1,26 @@
+## Penqwin ERP 6.14.0
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.14.0.exe` (the full installer) | 34.4 MB | `5d2652dfd434c5749efd9cc794a59ceb402b2b87d395087af194a93b08366e0b` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.1 MB | `6c2425389375cad687d5d07b11ad29a2b723a6cae477a7f2e541dbec528f0ed2` |
+
+`Penqwin-ERP-6.14.0-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
+
+### New in 6.14.0
+
+- **Notification Center.** One screen for everything that needs you, with Inbox, Snoozed, Dismissed and History views, search and categories. Record a supplier payment or move its due date, deposit, clear or bounce a cheque, or take a backup from the notification itself. Each check can be switched on or off there.
+- **Reminders.** Add your own reminders, once or repeating daily to yearly. They are saved with your data, so backups include them.
+- **New start screen.** A choice of backgrounds, and a weekly or monthly calendar of supplier dues, cheques, expiry, refills, GST return dates and your reminders.
+- **New icons.** A new colour icon set on the side bar, start screen and settings, with small animations when you point at them.
+- **File icons.** PDF, CSV, Excel, JSON and picture buttons each have their own icon.
+
 ## Penqwin ERP 6.13.0
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
