@@ -2,6 +2,26 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.13.0
+
+### Added
+
+- Drawers on the right for picking items, accounts, customers, doctors and suppliers (or a dropdown, chosen in Settings, Theme).
+- Settings panels on the billing counter and purchase entry: which columns show and where the cursor goes next.
+- Backspace in an empty box goes back to the previous field; a number key picks a choice such as the packaging.
+- Typed field hints in empty boxes (off, first 3 times, or always).
+- Udyam number, MSME type and type of constitution on the business profile; Udyam number and MSME type print on bills, notes, receipts and PDFs.
+- Marg distributor invoice files can be imported as purchases.
+- Settings, Backup and Restore can reset all data after taking a backup.
+
+### Changed
+
+- Loose sale is switched off for liquids and ointments that are not in a strip (stock is not changed).
+- The app window behaves as a Windows program: no browser right-click menu, reload, find or zoom.
+
+### Fixed
+
+- A bill that was refused can now be corrected and saved.
 ## 6.8.0
 
 ### Added

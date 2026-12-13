@@ -1,4 +1,4 @@
-## Penqwin ERP 6.8.0
+## Penqwin ERP 6.13.0
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
 
@@ -8,11 +8,26 @@ Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the
 
 | File | Size | SHA-256 |
 |---|---|---|
-| `Penqwin-ERP-Windows-6.8.0.exe` (the full installer) | 29.2 MB | `ac9b5ea8b181b8b414ba95cda2bf1955ea83e9929c5386d649cf4d50375be248` |
-| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.1 MB | `1159f3478ca8196f545b32fd670c062f62d4d561932616b0e03ceae98f178387` |
+| `Penqwin-ERP-Windows-6.13.0.exe` (the full installer) | 34.5 MB | `cc9902bf17e3016c436711317b99d404c8f129abbd8f943f8b8ec2583a8b50b4` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1.1 MB | `1129c0ed2c15390867c819f01de1f15b78f5ec57a1e01fe1e410c09206b6fcd4` |
 
-`Penqwin-ERP-6.8.0-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
+`Penqwin-ERP-6.13.0-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs. This release is for Windows only.
 
+### New in 6.13.0
+
+- **Faster picking.** Items, accounts, customers, doctors and suppliers can be picked from a drawer down the right side of the screen (or a dropdown, your choice in Settings, Theme).
+- **Your own billing and purchase screens.** A Settings panel on each lets you choose which columns show and where the cursor goes next.
+- **Keyboard entry.** Backspace in an empty box goes back to the field before, and a number key picks a choice such as the packaging.
+- **Typing help.** An empty box can show what to type in it. Turn it off or keep it always on in Settings, Theme.
+- **MSME details.** Add your Udyam number, MSME type and type of constitution to the business profile; the Udyam number and MSME type print on bills and PDFs.
+- **Marg distributor invoices.** The invoice files distributors send from Marg can be imported as purchases.
+- **Loose sale changed.** It is now switched off for liquids and ointments that are not in a strip, so they are counted and sold as full packs. Stock is not changed. Please check any item you do sell loose.
+- **Reset all data.** Settings, Backup and Restore can erase every record and start again, after taking a backup first.
+- Feels more like a Windows program: no browser right-click menu, reload or zoom in the app window.
+
+### Fixed
+
+- A bill that was refused can now be corrected and saved.
 ### New in 6.8.0
 
 - **Tabs.** Keep up to 10 screens open at once; what you typed stays as you switch between them. Ctrl+Tab and Ctrl+1 to 0 move between them, Ctrl+W closes one, Ctrl+Shift+T brings it back.
