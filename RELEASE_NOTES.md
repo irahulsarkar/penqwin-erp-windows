@@ -1,3 +1,35 @@
+## Penqwin ERP 6.15.0
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.15.0.exe` (the full installer) | 36,125,586 | `a791d6453662480ba05626f385ab7fadfef876e8a09c4ccbd13af0a646ec8466` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1,137,664 | `64d0d8820248e808ff029848463ac12587894604e59e480a7cb221af5ac9f1c5` |
+
+`Penqwin-ERP-6.15.0-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs.
+
+This release is for Windows only. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+### New in 6.15.0
+
+- **Dark mode, on by default.** The sun and moon button on the status bar switches back to light, and your choice is remembered on that computer. Printing stays black on white.
+- **Slimmer top bar.** Actions on each screen are compact icons, with Print at the top right.
+- **New invoice page.** Items on the left, payment, profit and dispatch on the right.
+- **Simpler dashboard.** The greeting block is gone; the search box stays at the top.
+- **Opens straight away.** The small start-up window and the shop shutter animation are gone.
+
+### Fixed
+
+- Tick boxes on list rows no longer force every column to the same width, so long names and invoice numbers stay on one line.
+- The selected tab on some screens had no background, so its name could not be read.
+- The Print Templates tab was drawn as a print button.
+- Headers and filter rows stay on one line in smaller windows.
+
 ## Penqwin ERP 6.14.0
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
@@ -20,6 +52,26 @@ Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the
 - **New start screen.** A choice of backgrounds, and a weekly or monthly calendar of supplier dues, cheques, expiry, refills, GST return dates and your reminders.
 - **New icons.** A new colour icon set on the side bar, start screen and settings, with small animations when you point at them.
 - **File icons.** PDF, CSV, Excel, JSON and picture buttons each have their own icon.
+
+### Linux (64-bit Intel and AMD)
+
+The first Linux build of this version. It has been tried only in a virtual Ubuntu, so please tell us how it runs on your computer. Run this in a terminal; run it again to update:
+
+```sh
+curl -fsSL https://github.com/irahulsarkar/penqwin-erp-windows/releases/download/v6.14.0/PenqwinERPSetup.sh | bash
+```
+
+The installer picks the right package: GTK4 for Ubuntu 24.04, Debian 13, Fedora 40 and newer; GTK3 for Ubuntu 22.04 and Debian 12.
+
+### macOS (12 Monterey or later, Apple Silicon and Intel)
+
+The first macOS build of this version. It has not yet been tried on a Mac, so please tell us how it runs. Run this in Terminal; run it again to update:
+
+```sh
+curl -fsSL https://github.com/irahulsarkar/penqwin-erp-windows/releases/download/v6.14.0/PenqwinERPSetup.command | bash
+```
+
+Or download `Penqwin-ERP-macOS-6.14.0.dmg` and drag Penqwin ERP to Applications. The app is not signed with an Apple Developer ID, so macOS will warn about an unidentified developer when you first open the downloaded app.
 
 ## Penqwin ERP 6.13.0
 

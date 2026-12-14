@@ -5,7 +5,7 @@
 
 When you write, include:
 
-- the version shown in the app (6.14.0 for this release) and your system and its version
+- the version shown in the app (6.15.0 on Windows, 6.14.0 on macOS and Linux) and your system and its version
 - what you were doing and what you expected to happen
 - a screenshot of any message shown
 

@@ -2,10 +2,33 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.15.0
+
+### Added
+
+- Dark mode, on by default, with a sun and moon switch on the status bar. The choice is kept per computer; printing is unaffected.
+
+### Changed
+
+- Screen headers are slim icon bars with Print at the top right.
+- The invoice page is redesigned: items on the left; payment, profit and dispatch on the right.
+- The dashboard header keeps only the search box and its tools.
+- The app opens straight at full size: the small start-up window and the opening animation are gone.
+- The bar over selected rows looks like the notification toast; selections are pale grey with no side bar.
+
+### Fixed
+
+- Row tick boxes forced equal column widths, squeezing names and overlapping invoice numbers with dates.
+- The selected tab on some screens was unreadable.
+- The Print Templates tab was drawn as a print button.
+- Headers and filter rows stay on one line in smaller windows.
+
 ## 6.14.0
 
 ### Added
 
+- macOS app (Apple Silicon and Intel in one .dmg) with a setup script that downloads, checks and installs it.
+- Linux packages (GTK4 and GTK3, 64-bit Intel and AMD) with a setup script that downloads, checks and installs them.
 - Notification Center: One screen for everything that needs you, with Inbox, Snoozed, Dismissed and History views, search and categories. Record a supplier payment or move its due date, deposit, clear or bounce a cheque, or take a backup from the notification itself. Each check can be switched on or off there.
 - Reminders: Add your own reminders, once or repeating daily to yearly. They are saved with your data, so backups include them.
 - New start screen: A choice of backgrounds, and a weekly or monthly calendar of supplier dues, cheques, expiry, refills, GST return dates and your reminders.
