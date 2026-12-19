@@ -18,7 +18,7 @@ The full list is in [docs/FEATURES.md](docs/FEATURES.md).
 
 ## Install
 
-1. On Windows 10/11, get `Penqwin-ERP-Windows-6.15.0.exe` from the [latest release](../../releases/latest). macOS and Linux stay on [6.14.0](../../releases/tag/v6.14.0): take `Penqwin-ERP-macOS-6.14.0.dmg`, or on Linux the `.deb`/`.tar.gz` that matches your distribution, as the notes of that release explain.
+1. On Windows 10/11, get `Penqwin-ERP-Windows-6.19.0.exe` from the [latest release](../../releases/latest). macOS and Linux stay on [6.14.0](../../releases/tag/v6.14.0): take `Penqwin-ERP-macOS-6.14.0.dmg`, or on Linux the `.deb`/`.tar.gz` that matches your distribution, as the notes of that release explain.
 2. Run it and follow the steps. No administrator rights are needed on Windows.
 3. Open the app and activate it with your licence.
 

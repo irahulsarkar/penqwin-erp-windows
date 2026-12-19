@@ -2,6 +2,58 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.19.0
+
+### Added
+
+- Scan bills with your phone: a QR code, pages dragged into order, several photos become one bill.
+- Phone scan works on any network (one-click firewall allowance; the installer adds the rule).
+- Any pack of pieces can be sold loose on retail (a box of syringes); liquids, powders and pastes stay whole-pack.
+
+### Changed
+
+- Retail bills never give free units.
+- The Google Drive sign-in page is simpler and opens the app.
+
+## 6.18.0
+
+### Added
+
+- Batch Pricing screen for wholesale slabs; the owner decides every selling price.
+- Edit, re-date, cancel and restore for sales, purchase and voucher entries.
+- Ctrl+Z and Ctrl+Y on entry screens.
+- Opening balances, cash and bank position, reconciliation and cheques.
+- Reverse charge and TDS 194Q.
+- Layouts for small screens.
+
+### Fixed
+
+- Bill totals, returns, stock reports, parties, import and restore fixes from a full audit.
+- Dialogs, tabs, key hints and dark mode made consistent.
+
+## 6.17.0
+
+### Added
+
+- Empty screens show small animated scenes that explain what to do next.
+
+### Fixed
+
+- Point of sale and invoice import fixes.
+
+## 6.16.0
+
+### Added
+
+- Supplier statements, claims and batch recall.
+- Opening stock mapping in purchase entry.
+- Full print preview with rulers for registers and reports.
+- Dot-matrix cut sheets, custom sizes and alignment.
+
+### Fixed
+
+- The printers page overflowed.
+- Activate now opens the buy page.
 ## 6.15.0
 
 ### Added

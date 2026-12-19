@@ -10,24 +10,24 @@
 | Printing | Any Windows printer; receipt printers and cash drawers through the Windows spooler | Any CUPS printer; receipt printers and cash drawers through CUPS |
 | Network | Needed to activate the licence and, optionally, for backup to Google Drive. Daily work does not depend on it | The same |
 
-Release 6.15.0 is for Windows only. macOS and Linux stay on [6.14.0](../../../releases/tag/v6.14.0).
+Release 6.19.0 is for Windows only. macOS and Linux stay on [6.14.0](../../../releases/tag/v6.14.0).
 
 ## Install on Windows
 
-1. Download `Penqwin-ERP-Windows-6.15.0.exe` from the [latest release](../../../releases/latest).
+1. Download `Penqwin-ERP-Windows-6.19.0.exe` from the [latest release](../../../releases/latest).
 2. Run it and follow the steps. The app is installed for the signed-in Windows user.
 3. Open Penqwin ERP. On the first start, activate it with your licence and complete the first-run setup.
 
 ## Linux
 
-The Linux packages are part of release 6.14.0, not 6.15.0. Get them and the install command from [its release page](../../../releases/tag/v6.14.0).
+The Linux packages are part of release 6.14.0, not 6.19.0. Get them and the install command from [its release page](../../../releases/tag/v6.14.0).
 
 ## Verify the download
 
 Each release lists the SHA-256 of every file. To check your copy:
 
 ```
-certutil -hashfile Penqwin-ERP-Windows-6.15.0.exe SHA256     (Windows, in a command prompt)
+certutil -hashfile Penqwin-ERP-Windows-6.19.0.exe SHA256     (Windows, in a command prompt)
 ```
 
 The result must match the release notes exactly. If it does not, download the file again.
@@ -67,4 +67,4 @@ Your data folder is left in place, so a later reinstall finds it. Delete it only
 
 ## For IT administrators
 
-The Windows installer is an Inno Setup program and accepts its standard switches, for example `Penqwin-ERP-Windows-6.15.0.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`.
+The Windows installer is an Inno Setup program and accepts its standard switches, for example `Penqwin-ERP-Windows-6.19.0.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`.
