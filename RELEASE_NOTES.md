@@ -1,3 +1,138 @@
+## Penqwin ERP 6.21.0
+
+For Windows 10 and 11, 64-bit. An existing Penqwin ERP is upgraded in place and keeps its data. No administrator rights needed.
+
+**Download `Penqwin-ERP-Windows-6.21.0.exe`** (the full installer, 40 MB). `PenqwinERPSetup.exe` is a small downloader that fetches the newest version. You do not need the other two files.
+
+### Bills and printing
+
+- **A new invoice design, the Penqwin Bill**, is the default for shops and distributors. A distributor's bill has a Free column; a shop's bill names the pharmacist.
+- The same design prints quotations, credit and debit notes, purchase invoices, purchase orders, sales orders and challans, and makes the WhatsApp PDF and picture.
+- **Original, duplicate and triplicate** copies in one print.
+- Pack sizes read as on the strip: 10Tabs, 15Caps, 100ml. Previous dues, the declaration and the jurisdiction print on the bill.
+- 14 older templates are removed and 13 remain. If you used a removed one, your bills now print with the Penqwin Bill. You can choose another in Settings, Print Templates.
+
+### Purchase entry
+
+- Totals agree with the supplier's bill to the paisa.
+- A discount can be taken after GST, and a free scheme can be entered as an amount instead of a quantity.
+- The landed price is corrected.
+
+### Also fixed
+
+- Purchases, payments and returns dated today are accepted between midnight and 5:30 am.
+
+The installers are not code-signed yet, so Windows SmartScreen may ask you to confirm. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.21.0.exe` | 40250797 | `7ca08c9a1104601c3317ed89bb316cffbf27025b61f79b1b8ea5a3e05214b590` |
+| `PenqwinERPSetup.exe` | 1138176 | `d411c86a03ce8dc604a4c16fb478aadc8e866d7253f6760b4758b7da4abc5a08` |
+
+## Penqwin ERP 6.19.4
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.19.4.exe` (the full installer) | 40054794 | `b62abd666eca55f53f7e228ea57b2d2481195e18c9ffd86a13cc3542fc5a687f` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1137664 | `c3a344524040b1877dd685cc07593f10891fa71cc178b12e74153a007ded392e` |
+
+`Penqwin-ERP-6.19.4-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs.
+
+This release is for Windows only. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+### New in 6.19.4
+
+- **Reloading the page after a Google sign-in** shows a short page (the sign-in link was already used) instead of error text.
+- Includes everything in 6.19.3: the Review Imported Invoice tab closes after the import, the cloud backup folder is called Penqwin Backup, another edition's data no longer stops the cloud backup, and the backup status shows no technical text.
+
+## Penqwin ERP 6.19.3
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.19.3.exe` (the full installer) | 40051202 | `a6a31b2b82a4fe76fdfe23cb9535f3061d19076442753011c8b55846beb5a203` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1137664 | `13845dc0f709d758886b2ac82b5b7832bc947d2f7d9c18979bb35369a743ac64` |
+
+`Penqwin-ERP-6.19.3-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs.
+
+This release is for Windows only. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+### New in 6.19.3
+
+- **The Review Imported Invoice tab closes** once the import is added to Purchase Entry, and Purchase Entry opens in its place.
+- **The cloud backup folder is now called Penqwin Backup.** An existing SARK ERP Backup folder is renamed, its backup kept.
+- **A data folder last used by another edition** no longer stops the cloud backup.
+- **The backup status never shows technical text.** The Connected page after Google sign-in always shows.
+
+## Penqwin ERP 6.19.2
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.19.2.exe` (the full installer) | 40051823 | `7cae12059ae2f799d8ebe8b7ec66ef60e08138bcbb2d484d5e6cac03b3f7c90f` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1137664 | `0a222865f619cb5902ce3d2ad19bea71933fa1fbd78dff5a31ee7c26c80c0ec3` |
+
+`Penqwin-ERP-6.19.2-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs.
+
+This release is for Windows only. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+### New in 6.19.2
+
+- **The "Connected" page after Google sign-in no longer stays blank.**
+- **Backup status** says No internet connection only when the network is down; other problems show their reason.
+- Includes the new Google Drive sign-in client from 6.19.1, and everything in 6.19.0.
+
+
+- **Scan bills with your phone.** Scan a QR code on the Purchase import screen and send photos from your phone over your own Wi-Fi. Drag the pages into order; several photos become one bill, and a queue handles many bills at once.
+- **Phone scan works on any network.** One click allows it on a Public network, and the installer adds the Windows firewall rule for this program only.
+- **Any pack of pieces can be sold loose on retail.** A box of 400 syringes can be sold by the piece. Liquids, powders and pastes, and bottles, vials and tubes, stay whole-pack.
+- **Retail bills never give free units.** Free goods stay a wholesale feature.
+- **A simpler Google Drive sign-in page** that opens the app when you are connected.
+
+## Penqwin ERP 6.19.1
+
+Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.
+
+### Windows
+
+Works on Windows 10 and 11, 64-bit. No administrator rights needed; just run the installer.
+
+| File | Size | SHA-256 |
+|---|---|---|
+| `Penqwin-ERP-Windows-6.19.1.exe` (the full installer) | 40055314 | `46bdf325fea6daa79353b36372d70d5a29ccaeecd566b1c9e441ed0f73e5eafa` |
+| `PenqwinERPSetup.exe` (a small downloader that fetches the newest version from this page) | 1137664 | `fe01a449d6b137aef8429e52742514c16a2156ece7d27a1f121729b0f28b952c` |
+
+`Penqwin-ERP-6.19.1-windows-x64.zip` and `latest-windows.json` are what the downloader reads. You do not need them. Neither installer is code-signed yet, so Windows SmartScreen may ask you to confirm before it runs.
+
+This release is for Windows only. macOS and Linux stay on [6.14.0](https://github.com/irahulsarkar/penqwin-erp-windows/releases/tag/v6.14.0).
+
+### New in 6.19.1
+
+- **Rebuilt with the new Google Drive sign-in client.** Everything else is as in 6.19.0.
+
+
+- **Scan bills with your phone.** Scan a QR code on the Purchase import screen and send photos from your phone over your own Wi-Fi. Drag the pages into order; several photos become one bill, and a queue handles many bills at once.
+- **Phone scan works on any network.** One click allows it on a Public network, and the installer adds the Windows firewall rule for this program only.
+- **Any pack of pieces can be sold loose on retail.** A box of 400 syringes can be sold by the piece. Liquids, powders and pastes, and bottles, vials and tubes, stay whole-pack.
+- **Retail bills never give free units.** Free goods stay a wholesale feature.
+- **A simpler Google Drive sign-in page** that opens the app when you are connected.
+
 ## Penqwin ERP 6.19.0
 
 Pharmacy management software for India. An existing Penqwin ERP or SARK ERP install is upgraded in place and keeps its data.

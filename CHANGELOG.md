@@ -2,6 +2,36 @@
 
 All notable changes to Penqwin ERP for Windows are listed here, newest first.
 
+## 6.21.0
+
+- New default invoice design, the Penqwin Bill, for shops and distributors; it also prints quotations, credit and debit notes, purchase invoices, orders and challans, and makes the WhatsApp PDF and picture.
+- Original, duplicate and triplicate copies in one print; pack sizes as on the strip; previous dues, declaration and jurisdiction on the bill.
+- 14 older print templates removed, 13 remain. A profile that used a removed one prints with the Penqwin Bill.
+- Purchase entry: totals exact to the paisa, a discount after GST, a free amount, the landed price corrected.
+- Purchases, payments and returns dated today are accepted between midnight and 5:30 am.
+
+## 6.20.0
+
+- Read invoices with your own AI key, with no daily limit.
+- Start screen: many new backgrounds in light and dark, Tide Current by default, and a swimming whale that follows the pointer.
+- Line discounts show on the bill and the day sheet.
+
+## 6.19.4
+
+- Reloading the page after a Google sign-in shows a short page instead of error text.
+
+## 6.19.3
+
+- Review Imported Invoice closes after the import; the cloud backup folder is Penqwin Backup; another edition's data no longer stops the backup; the backup status shows no technical text.
+
+## 6.19.2
+
+- Fixed the blank Connected page after Google sign-in; the backup status says No internet only for network failures.
+
+## 6.19.1
+
+- Rebuilt with the new Google Drive sign-in client; otherwise as 6.19.0.
+
 ## 6.19.0
 
 ### Added
